@@ -1,0 +1,16 @@
+﻿@using Microsoft.AspNetCore.Components.Routing
+
+<button onclick="@Click">Throw Error Wait 30 Seconds</button>
+@code {
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        base.OnAfterRender(firstRender);
+    }
+
+    void Click()
+    {
+        FileHelper fileHelper = new();
+        fileHelper.PickSingleFile();
+    }
+}
